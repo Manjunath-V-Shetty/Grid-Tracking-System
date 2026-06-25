@@ -1,0 +1,2 @@
+# Grid-Tracking-System
+AUTOMATED ALGO TRADING STRATEGY
